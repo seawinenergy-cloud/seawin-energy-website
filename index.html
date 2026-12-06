@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seawin Energy Solutions provides manpower supply, 2D and 3D tools training, and detail engineering and design services for oil, gas and refinery projects.">
+  <meta name="theme-color" content="#071a2b">
+  <title>Seawin Energy Solutions | Engineering Capability. Delivered.</title>
+  <style>
+    :root{--navy:#102b4c;--navy2:#17395c;--teal:#c2a65a;--teal2:#dfc77f;--ink:#122b3d;--muted:#607586;--paper:#f4f8fa;--white:#fff;--line:#dce7ec;--gold:#f2b85b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{background:#041320;color:#b9cbd5;font-size:12px;padding:9px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.topbar strong{color:var(--teal2);font-weight:600}
+    header{position:sticky;top:0;z-index:20;background:rgba(7,26,43,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.09)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:750;letter-spacing:.02em}.brandmark{width:54px;height:42px;object-fit:contain;display:block;flex:none}.brand small{display:block;font-size:9px;color:#9bb2bf;letter-spacing:.19em;font-weight:650;margin-top:-3px}.navlinks{display:flex;align-items:center;gap:28px;color:#c3d2db;font-size:13px;font-weight:600}.navlinks a:hover{color:var(--teal2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:7px;padding:13px 19px;background:var(--teal);color:#052331;font-size:13px;font-weight:800;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{background:#66dfd0;transform:translateY(-2px)}.menu{display:none;background:none;border:1px solid #466071;color:white;border-radius:7px;padding:8px 11px;font-size:20px}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 30%,#15506a 0%,transparent 37%),linear-gradient(115deg,#071a2b 0%,#0a263a 62%,#0b3446 100%);color:#fff;padding:100px 0 92px}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent,#000)}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #6de1d522;border-radius:50%;right:-80px;top:-130px;box-shadow:0 0 0 45px #6de1d50a,0 0 0 95px #6de1d507}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--teal2);font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:800}.eyebrow:before{content:"";width:25px;height:2px;background:var(--teal)}h1{font-size:clamp(42px,5.2vw,68px);line-height:1.06;letter-spacing:-.045em;margin:22px 0 22px;max-width:720px}h1 span{color:var(--teal2)}.hero-copy{font-size:17px;color:#b9cbd5;max-width:590px;line-height:1.8}.hero-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:32px}.btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #75909e;color:#fff;border-radius:7px;padding:12px 19px;font-size:13px;font-weight:700}.btn-outline:hover{border-color:var(--teal);color:var(--teal2)}.hero-note{margin-top:44px;display:flex;gap:24px;flex-wrap:wrap;color:#a9beca;font-size:12px}.hero-note span{display:flex;align-items:center;gap:8px}.dot{width:6px;height:6px;background:var(--teal);border-radius:50%;display:inline-block}
+    .visual{position:relative;min-height:390px;display:grid;place-items:center}.orbit{width:330px;height:330px;border:1px solid #6de1d544;border-radius:50%;position:absolute}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #6de1d522;border-radius:50%;inset:30px}.orbit:after{inset:67px}.core{width:205px;height:205px;border-radius:50%;background:linear-gradient(145deg,#1e9b9a,#0b4054);display:grid;place-items:center;text-align:center;box-shadow:0 0 80px #20c6b455,inset 0 0 35px #a5fff322;z-index:2}.core b{font-size:42px;letter-spacing:-.07em;display:block;color:#eafffc}.core small{font-size:10px;letter-spacing:.2em;color:#b4eee6;text-transform:uppercase}.orbit-label{position:absolute;z-index:3;background:#102f43;border:1px solid #397184;padding:12px 15px;border-radius:8px;color:#d7e9ef;font-size:11px;box-shadow:0 12px 35px #0003}.orbit-label b{display:block;color:var(--teal2);font-size:13px}.l1{top:36px;left:4px}.l2{top:80px;right:-10px}.l3{bottom:44px;left:4px}.l4{bottom:30px;right:-8px}
+    .trust{background:#0c263b;color:#d3e1e7;border-bottom:1px solid #284456}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:23px 0}.trust-item{padding:2px 22px;border-right:1px solid #315064}.trust-item:first-child{padding-left:0}.trust-item:last-child{border:0}.trust-item b{display:block;color:#fff;font-size:14px}.trust-item span{font-size:11px;color:#9db4c0}
+    section{padding:92px 0}.section-head{max-width:670px;margin-bottom:42px}.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#078f87;font-weight:850}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-.04em;line-height:1.13;margin:13px 0 15px;color:var(--navy)}.section-head p{color:var(--muted);font-size:15px;margin:0}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:75px;align-items:center}.about-panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:34px;position:relative;overflow:hidden}.about-panel:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #20c6b433;border-radius:50%;right:-75px;bottom:-90px;box-shadow:0 0 0 25px #20c6b40b,0 0 0 50px #20c6b408}.about-panel .big{font-size:58px;line-height:1;color:#0b7f7a;font-weight:850;letter-spacing:-.06em}.about-panel h3{font-size:18px;margin:15px 0 8px;color:var(--navy)}.about-panel p{font-size:13px;color:var(--muted);max-width:340px}.about-copy h2{font-size:clamp(30px,4vw,43px);letter-spacing:-.04em;line-height:1.13;margin:13px 0 18px;color:var(--navy)}.about-copy p{color:var(--muted);font-size:15px}.checklist{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:25px}.check{font-size:13px;font-weight:700;display:flex;gap:9px;align-items:center}.check i{font-style:normal;width:21px;height:21px;border-radius:50%;background:#dff7f2;color:#087e75;display:grid;place-items:center;font-size:12px}
+    .services{background:var(--paper)}.services .section-head{text-align:center;margin-left:auto;margin-right:auto}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:29px 27px;transition:.25s;min-height:280px}.service-card:hover{transform:translateY(-5px);border-color:#9adbd3;box-shadow:0 18px 40px #0b35420d}.service-icon{width:48px;height:48px;border-radius:12px;background:#e5f7f4;color:#07877e;display:grid;place-items:center;font-size:23px;margin-bottom:24px}.service-card .num{font-size:10px;letter-spacing:.16em;color:#0b9a8e;font-weight:800}.service-card h3{font-size:19px;line-height:1.25;margin:9px 0 12px;color:var(--navy)}.service-card p{font-size:13px;color:var(--muted);margin:0 0 20px}.service-card a{font-size:12px;color:#087f78;font-weight:800}
+    .industries-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.industry-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.industry{border:1px solid var(--line);border-radius:9px;padding:18px;background:#fff}.industry b{display:block;font-size:14px;color:var(--navy)}.industry span{font-size:11px;color:var(--muted)}.industry-mark{color:#0a948a;font-size:20px;margin-bottom:7px}.industry-copy h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.04em;line-height:1.15;color:var(--navy);margin:12px 0 16px}.industry-copy p{color:var(--muted);font-size:15px}
+    .approach{background:var(--navy);color:#fff}.approach .section-head h2{color:#fff}.approach .section-head p{color:#a9bdc8}.approach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}.step{padding:24px 23px 12px;border-top:1px solid #315063;position:relative}.step:first-child{padding-left:0}.step .step-no{font-size:12px;color:var(--teal2);letter-spacing:.12em;font-weight:800}.step h3{font-size:17px;margin:16px 0 8px}.step p{font-size:12px;color:#a9bdc8;margin:0}.step:before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+    .cta{padding:70px 0;background:linear-gradient(110deg,#0a3a4d,#0d766f);color:#fff}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.04em;line-height:1.15;margin:0 0 10px}.cta p{margin:0;color:#c2e5e1;font-size:14px}.cta .btn{background:#fff;color:#07333e;white-space:nowrap}
+    .contact{background:#f5f8fa}.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.contact-copy h2{font-size:40px;letter-spacing:-.04em;line-height:1.1;color:var(--navy);margin:12px 0 17px}.contact-copy p{color:var(--muted);font-size:14px}.contact-note{margin-top:27px;padding:18px;border-left:3px solid var(--teal);background:#eaf5f5;color:#42606e;font-size:12px}.contact-note a{color:#102b4c;font-weight:800;text-decoration:underline;text-underline-offset:2px}.contact-form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px;box-shadow:0 12px 35px #0b35420a}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{margin-bottom:16px}.field label{display:block;font-size:11px;font-weight:800;color:#345163;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #d7e2e8;border-radius:7px;padding:12px 13px;font:inherit;font-size:13px;color:var(--ink);outline:none;background:#fff}.field input:focus,.field select:focus,.field textarea:focus{border-color:#20b7aa;box-shadow:0 0 0 3px #20b7aa18}.field textarea{min-height:115px;resize:vertical}.form-hint{font-size:10px;color:#8195a1;margin:12px 0 0}.form-status{display:none;margin-top:12px;font-size:12px;color:#087e75;background:#e6f7f3;padding:10px;border-radius:6px}
+    footer{background:#041320;color:#9bb0bc;padding:34px 0 24px}.footer-top{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-bottom:25px;border-bottom:1px solid #1c3444}.footer-links{display:flex;gap:22px;font-size:12px}.footer-links a:hover{color:var(--teal2)}.copyright{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;font-size:10px;color:#718a98}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#071a2b;padding:20px 24px 25px;flex-direction:column;align-items:flex-start;gap:18px;border-top:1px solid #294153}.navlinks.open{display:flex}.nav-cta{display:none}.menu{display:block}.hero-grid,.about-grid,.industries-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:75px 0 60px}.visual{min-height:330px}.orbit{width:280px;height:280px}.core{width:170px;height:170px}.l2,.l4{right:0}.trust-grid{grid-template-columns:1fr 1fr;row-gap:18px}.trust-item:nth-child(2){border:0}.trust-item:nth-child(3){padding-left:0}.service-grid{grid-template-columns:1fr 1fr}.approach-grid{grid-template-columns:1fr 1fr;row-gap:28px}.step:nth-child(3){padding-left:0}.cta-inner{align-items:flex-start;flex-direction:column}.contact-grid{gap:30px}}
+    @media(max-width:560px){.wrap{width:min(100% - 32px,1160px)}.topbar .wrap{font-size:10px}.hero{padding-top:60px}.hero-copy{font-size:15px}.visual{min-height:285px;transform:scale(.9);margin:-10px -15px}.orbit{width:260px;height:260px}.core{width:155px;height:155px}.orbit-label{font-size:9px;padding:9px 11px}.orbit-label b{font-size:11px}.l1{left:-4px}.l2{right:-5px}.l3{left:-5px}.l4{right:-5px}.trust-grid{padding:20px 0}.trust-item{padding:0 12px}.trust-item b{font-size:12px}.trust-item span{font-size:10px}section{padding:68px 0}.service-grid,.industry-list,.approach-grid,.checklist{grid-template-columns:1fr}.service-card{min-height:auto}.step,.step:first-child,.step:nth-child(3){padding-left:18px}.form-row{grid-template-columns:1fr;gap:0}.contact-form{padding:21px}.footer-top{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}.about-panel{padding:27px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span><strong>SEAWIN ENERGY SOLUTIONS</strong> &nbsp;|&nbsp; Engineering support for critical projects</span><span><a href="mailto:careers@seawinenergy.com">careers@seawinenergy.com</a> &nbsp;·&nbsp; <a href="tel:+917382867268">+91 73828 67268</a></span></div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Seawin Energy Solutions home"><img class="brandmark" src="seawin-logo.jpg" alt="Seawin Energy Solutions logo"><span>SEAWIN ENERGY<small>SOLUTIONS</small></span></a>
+    <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#industries">Industries</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a></nav>
+    <a class="nav-cta" href="#contact">Discuss a Project <span>↗</span></a><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </div></header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Engineering capability. Delivered.</div>
+        <h1>People. Skills.<br><span>Engineering.</span><br>One reliable partner.</h1>
+        <p class="hero-copy">Seawin Energy Solutions supports oil, gas and refinery projects with skilled manpower supply, practical 2D and 3D tools training, and detail engineering and design services.</p>
+        <div class="hero-actions"><a class="btn" href="#services">Explore Our Services <span>→</span></a><a class="btn-outline" href="#contact">Talk to Our Team</a></div>
+        <div class="hero-note"><span><i class="dot"></i> Project-focused support</span><span><i class="dot"></i> Technical capability</span><span><i class="dot"></i> Flexible engagement</span></div>
+      </div>
+      <div class="visual" aria-label="Illustration representing integrated engineering services">
+        <div class="orbit"></div><div class="core"><div><b>SEAWIN</b><small>Energy Solutions</small></div></div>
+        <div class="orbit-label l1"><b>01 / PEOPLE</b>Manpower supply</div>
+        <div class="orbit-label l2"><b>02 / SKILLS</b>2D & 3D training</div>
+        <div class="orbit-label l3"><b>03 / DESIGN</b>Detail engineering</div>
+        <div class="orbit-label l4"><b>PROJECTS</b>Oil · Gas · Refinery</div>
+      </div>
+    </div></section>
+
+    <div class="trust"><div class="wrap trust-grid">
+      <div class="trust-item"><b>Manpower Supply</b><span>People for project needs</span></div>
+      <div class="trust-item"><b>2D & 3D Training</b><span>Build technical capability</span></div>
+      <div class="trust-item"><b>Detail Engineering</b><span>Design and documentation</span></div>
+      <div class="trust-item"><b>Energy Sector Focus</b><span>Oil, gas and refinery</span></div>
+    </div></div>
+
+    <section id="about"><div class="wrap about-grid">
+      <div class="about-panel"><div class="big">S<span style="color:#20c6b4">/</span>E</div><h3>Integrated support for complex work</h3><p>Connecting capable people, relevant technical skills and engineering services to help project teams move work forward.</p></div>
+      <div class="about-copy"><div class="kicker">About Seawin</div><h2>Supporting the people and engineering behind every project.</h2>
+        <p>Seawin Energy Solutions provides focused technical and project support to the oil, gas and refinery industries. Our services bring together manpower supply, 2D and 3D software training, and detail engineering and design support.</p>
+        <p>We aim to understand each project's requirements and provide a practical, responsive service aligned with its scope, schedule and technical expectations.</p>
+        <div class="checklist"><div class="check"><i>✓</i> Project-oriented support</div><div class="check"><i>✓</i> Skills development</div><div class="check"><i>✓</i> Engineering focus</div><div class="check"><i>✓</i> Flexible service scope</div></div>
+      </div>
+    </div></section>
+
+    <section class="services" id="services"><div class="wrap">
+      <div class="section-head"><div class="kicker">What we do</div><h2>Services built around project requirements.</h2><p>From the right technical resources to design support and software training, Seawin brings complementary capabilities together for energy-sector projects.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">◈</div><div class="num">01 / MANPOWER</div><h3>Manpower Supply</h3><p>Technical manpower support for project and engineering requirements, with resourcing aligned to the roles, experience and scope defined by the client.</p><a href="#contact">Discuss manpower needs ↗</a></article>
+        <article class="service-card"><div class="service-icon">▦</div><div class="num">02 / TRAINING</div><h3>2D & 3D Tools Training</h3><p>Practical training to strengthen users' capability with 2D drafting and 3D engineering design tools used across project environments.</p><a href="#contact">Enquire about training ↗</a></article>
+        <article class="service-card"><div class="service-icon">⌘</div><div class="num">03 / ENGINEERING</div><h3>Detail Engineering & Design</h3><p>Engineering and design support for oil, gas and refinery projects, shaped around defined deliverables, project standards and technical requirements.</p><a href="#contact">Discuss engineering scope ↗</a></article>
+      </div>
+    </div></section>
+
+    <section id="industries"><div class="wrap industries-grid">
+      <div class="industry-copy"><div class="kicker">Industries we support</div><h2>Focused on the energy and process industries.</h2><p>We align our services with the technical demands and project environments found across oil, gas and refining. Tell us about your facility, project phase or scope and we can discuss the support required.</p><a class="btn" href="#contact" style="margin-top:14px">Start a Conversation ↗</a></div>
+      <div class="industry-list">
+        <div class="industry"><div class="industry-mark">⌁</div><b>Oil & Gas</b><span>Project and engineering support</span></div>
+        <div class="industry"><div class="industry-mark">◉</div><b>Refineries</b><span>Technical services and design</span></div>
+        <div class="industry"><div class="industry-mark">⌬</div><b>Process Facilities</b><span>Multidisciplinary project needs</span></div>
+        <div class="industry"><div class="industry-mark">▤</div><b>Engineering Projects</b><span>People, training and delivery</span></div>
+      </div>
+    </div></section>
+
+    <section class="approach" id="approach"><div class="wrap">
+      <div class="section-head"><div class="kicker">How we work</div><h2>A clear, collaborative approach.</h2><p>We start by understanding what the project needs, then align the service scope and engagement with your team.</p></div>
+      <div class="approach-grid">
+        <div class="step"><div class="step-no">STEP 01</div><h3>Understand</h3><p>Discuss your project, technical requirements, timelines and priorities.</p></div>
+        <div class="step"><div class="step-no">STEP 02</div><h3>Define the Scope</h3><p>Identify the right manpower, training or engineering support required.</p></div>
+        <div class="step"><div class="step-no">STEP 03</div><h3>Align & Plan</h3><p>Agree on deliverables, expectations and a practical way of working.</p></div>
+        <div class="step"><div class="step-no">STEP 04</div><h3>Support Delivery</h3><p>Coordinate with your team and keep the agreed requirements in focus.</p></div>
+      </div>
+    </div></section>
+
+    <section class="cta"><div class="wrap cta-inner"><div><h2>Have a project requirement?</h2><p>Let's discuss the people, skills or engineering support your team needs.</p></div><a class="btn" href="#contact">Connect with Seawin <span>→</span></a></div></section>
+
+    <section class="contact" id="contact"><div class="wrap contact-grid">
+      <div class="contact-copy"><div class="kicker">Contact us</div><h2>Let's talk about your next project.</h2><p>Share a few details about your requirement. Our team can then understand the scope and the type of support you are looking for.</p><div class="contact-note"><b>Contact Seawin Energy Solutions</b><br>Email: <a href="mailto:careers@seawinenergy.com">careers@seawinenergy.com</a><br>Phone: <a href="tel:+917382867268">+91 73828 67268</a><br><br>For project enquiries, share your manpower, training or engineering requirements using the form.</div></div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row"><div class="field"><label for="name">YOUR NAME *</label><input id="name" name="name" placeholder="Full name" required></div><div class="field"><label for="company">COMPANY</label><input id="company" name="company" placeholder="Company name"></div></div>
+        <div class="form-row"><div class="field"><label for="email">EMAIL ADDRESS *</label><input id="email" name="email" type="email" placeholder="name@company.com" required></div><div class="field"><label for="phone">PHONE NUMBER</label><input id="phone" name="phone" type="tel" placeholder="+91"></div></div>
+        <div class="field"><label for="service">SERVICE OF INTEREST *</label><select id="service" name="service" required><option value="">Select a service</option><option>Manpower Supply</option><option>2D & 3D Tools Training</option><option>Detail Engineering & Design</option><option>Multiple Services / Other</option></select></div>
+        <div class="field"><label for="message">PROJECT REQUIREMENT *</label><textarea id="message" name="message" placeholder="Tell us about your project, scope, location and timeline..." required></textarea></div>
+        <button class="btn" type="submit">Prepare Enquiry <span>→</span></button>
+        <p class="form-hint">This is a front-end website template. Connect the form to your business email or CRM before publishing to receive enquiries.</p>
+        <div class="form-status" id="formStatus" role="status"></div>
+      </form>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap"><div class="footer-top">
+    <a class="brand" href="#home"><img class="brandmark" src="seawin-logo.jpg" alt="Seawin Energy Solutions logo"><span>SEAWIN ENERGY<small>SOLUTIONS</small></span></a>
+    <div class="footer-links"><a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Contact</a><a href="mailto:careers@seawinenergy.com">Email</a><a href="tel:+917382867268">Call us</a></div>
+  </div><div class="copyright"><span>© <span id="year"></span> Seawin Energy Solutions. All rights reserved.</span><span>Manpower Supply · 2D & 3D Training · Detail Engineering & Design</span></div></div></footer>
+  <script>
+    const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰';});
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const status=document.getElementById('formStatus');status.style.display='block';status.textContent='Your details are validated in this demo. To receive real enquiries, connect this form to your email or CRM before going live.';});
+  </script>
+</body>
+</html>
